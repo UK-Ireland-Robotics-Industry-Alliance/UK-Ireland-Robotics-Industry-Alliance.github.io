@@ -1,21 +1,18 @@
-# UK–Ireland Robotics Industry Alliance Website Draft
+# GRACE Grant Website Draft
 
-This folder contains a static one-page website draft for the proposed UK–Ireland Robotics Industry Alliance.
+This folder contains a static one-page website draft for GRACE: Generalisable Robotic AI for Construction Environments.
+
+The website is scoped to the grant only and is intended as a pitch tool for companies considering support or participation. Public people and company lists should include only those directly involved in, or formally supporting, the GRACE grant.
 
 ## Files
-- `index.html` — homepage content and structure
-- `styles.css` — responsive visual design
-- `script.js` — mobile navigation toggle
+- `index.html` - homepage content and structure
+- `styles.css` - responsive visual design
+- `script.js` - mobile navigation toggle
 
 ## How to preview
 Open `index.html` in a browser.
 
 ## Before public launch
-1. Replace `contact@ukir-robotics.org` with a confirmed alliance email address.
-2. Do not list Oxford, Cambridge, UCL, Huawei, Trimble or any company as confirmed founders/sponsors until approval is obtained.
-3. Replace “Proposed founding academic network” with “Founding academic network” only after institutional agreement.
-4. Consider adding real photos, logos and named leadership after permission is secured.
-5. Keep internal trust records, recommendation notes and relationship spreadsheets private to co-founders; the public website should only describe the referral-based membership model at a high level.
-
-## Suggested public positioning
-The site intentionally uses a “lightweight but trusted alliance model”: it is open enough to grow quickly at the early stage, but built around referrals, active contribution and later institutionalisation.
+1. Confirm all listed grant team members and supporting companies have approved public inclusion.
+2. Replace placeholder or externally hosted imagery with approved photos and logos where needed.
+3. Keep internal trust records, recommendation notes and relationship spreadsheets private; the public website should only describe GRACE participation and support at a high level.

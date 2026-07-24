@@ -14,3 +14,13 @@ if (navToggle && nav) {
     });
   });
 }
+
+document.querySelectorAll('.person-photo img, .logo-frame img').forEach((image) => {
+  image.addEventListener('error', () => {
+    const parent = image.parentElement;
+    if (parent) {
+      parent.classList.add('is-fallback');
+    }
+    image.remove();
+  });
+});
